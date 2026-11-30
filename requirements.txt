@@ -1,0 +1,9 @@
+# Data loading and tabular analysis
+pandas>=3.0.6,<4.0
+
+# Static charts for exploratory analysis
+matplotlib>=3.11,<4.0
+
+# Interactive local dashboard
+streamlit>=1.67,<2.0
+
