@@ -1,0 +1,98 @@
+Date,Mode,Category,Subcategory,Note,Amount,Income/Expense,Currency
+01/01/2024,Cash,Salary,,,32000.0,Income,INR
+04/01/2024 10:07:00,UPI,Transportation,Bus or metro,Synthetic sample transaction 002,283.0,Expense,INR
+07/01/2024,Debit Card,Household,Supplies,Synthetic sample transaction 003,694.0,Expense,INR
+10/01/2024 12:21:00,Cash,Health,Pharmacy,Synthetic sample transaction 004,1069.0,Expense,INR
+13/01/2024,UPI,Entertainment,Streaming,Synthetic sample transaction 005,1088.0,Expense,INR
+16/01/2024 14:35:00,Debit Card,Utilities,Electricity,Synthetic sample transaction 006,1365.0,Expense,INR
+19/01/2024,Cash,Education,Books,Synthetic sample transaction 007,250.0,Expense,INR
+22/01/2024 16:49:00,UPI,Food,Groceries,Synthetic sample transaction 008,497.0,Expense,INR
+25/01/2024,Debit Card,Transportation,Bus or metro,,1270.0,Expense,INR
+28/01/2024 18:03:00,Cash,Interest,Savings,Synthetic sample transaction 010,125.0,Income,INR
+31/01/2024,UPI,Health,Pharmacy,Synthetic sample transaction 011,1312.0,Expense,INR
+03/02/2024 10:17:00,Debit Card,Entertainment,,Synthetic sample transaction 012,1179.0,Expense,INR
+06/02/2024,Cash,Utilities,Electricity,Synthetic sample transaction 013,901.0,Expense,INR
+09/02/2024 12:31:00,UPI,Money transfer,Own account,Synthetic sample transaction 014,2500.0,Transfer-Out,INR
+12/02/2024,Debit Card,Food,Groceries,Synthetic sample transaction 015,1161.0,Expense,INR
+15/02/2024 14:45:00,Cash,Transportation,Bus or metro,Synthetic sample transaction 016,1765.0,Expense,INR
+18/02/2024,UPI,Household,Supplies,,1536.0,Expense,INR
+21/02/2024 16:59:00,Debit Card,Health,Pharmacy,Synthetic sample transaction 018,1630.0,Expense,INR
+24/02/2024,Cash,Salary,Monthly pay,Synthetic sample transaction 019,32000.0,Income,INR
+27/02/2024 18:13:00,UPI,Money transfer,Family transfer,Synthetic sample transaction 020,800.0,Expense,INR
+01/03/2024,Debit Card,Education,Books,Synthetic sample transaction 021,1613.0,Expense,INR
+04/03/2024 10:27:00,Cash,Food,Groceries,Synthetic sample transaction 022,1045.0,Expense,INR
+07/03/2024,UPI,Transportation,,Synthetic sample transaction 023,1578.0,Expense,INR
+10/03/2024 12:41:00,Debit Card,Investment,Monthly contribution,Synthetic sample transaction 024,2000.0,Expense,INR
+13/03/2024,Cash,Health,Pharmacy,,1623.0,Expense,INR
+16/03/2024 14:55:00,UPI,Entertainment,Streaming,Synthetic sample transaction 026,1241.0,Expense,INR
+19/03/2024,Debit Card,Money transfer,Own account,Synthetic sample transaction 027,1000.0,Transfer-Out,INR
+22/03/2024 16:09:00,Cash,Interest,Savings,Synthetic sample transaction 028,125.0,Income,INR
+25/03/2024,UPI,Food,Groceries,Synthetic sample transaction 029,531.0,Expense,INR
+28/03/2024 18:23:00,Debit Card,Public Provident Fund,Monthly deposit,Synthetic sample transaction 030,1500.0,Expense,INR
+31/03/2024,Cash,Household,Supplies,Synthetic sample transaction 031,45.0,Expense,INR
+03/04/2024 10:37:00,UPI,Transportation,Occasional travel,Synthetic sample transaction 032,12000.0,Expense,INR
+06/04/2024,Debit Card,Entertainment,Streaming,,1297.0,Expense,INR
+09/04/2024 12:51:00,Cash,Utilities,,Synthetic sample transaction 034,205.0,Expense,INR
+12/04/2024,UPI,Education,Books,Synthetic sample transaction 035,266.0,Expense,INR
+15/04/2024 14:05:00,Debit Card,Food,Groceries,Synthetic sample transaction 036,628.0,Expense,INR
+18/04/2024,Cash,Salary,Monthly pay,Synthetic sample transaction 037,32000.0,Income,INR
+21/04/2024 16:19:00,UPI,Household,Supplies,Synthetic sample transaction 038,1712.0,Expense,INR
+24/04/2024,Debit Card,Money transfer,Family transfer,Synthetic sample transaction 039,800.0,Expense,INR
+27/04/2024 18:33:00,Cash,Money transfer,Own account,Synthetic sample transaction 040,500.0,Transfer-Out,INR
+30/04/2024,UPI,Utilities,Electricity,,960.0,Expense,INR
+03/05/2024 10:47:00,Debit Card,Education,Books,Synthetic sample transaction 042,63.0,Expense,INR
+06/05/2024,Cash,Food,Groceries,Synthetic sample transaction 043,1708.0,Expense,INR
+09/05/2024 12:01:00,UPI,Transportation,Bus or metro,Synthetic sample transaction 044,1443.0,Expense,INR
+12/05/2024,Debit Card,Household,,Synthetic sample transaction 045,1044.0,Expense,INR
+15/05/2024 14:15:00,Cash,Interest,Savings,Synthetic sample transaction 046,125.0,Income,INR
+18/05/2024,UPI,Investment,Monthly contribution,Synthetic sample transaction 047,2000.0,Expense,INR
+21/05/2024 16:29:00,Debit Card,Utilities,Electricity,Synthetic sample transaction 048,1431.0,Expense,INR
+24/05/2024,Cash,Education,Books,,683.0,Expense,INR
+27/05/2024 18:43:00,UPI,Food,Groceries,Synthetic sample transaction 050,470.0,Expense,INR
+30/05/2024,Debit Card,Transportation,Bus or metro,Synthetic sample transaction 051,853.0,Expense,INR
+02/06/2024 10:57:00,Cash,Household,Supplies,Synthetic sample transaction 052,555.0,Expense,INR
+05/06/2024,UPI,Money transfer,Own account,Synthetic sample transaction 053,1000.0,Transfer-Out,INR
+08/06/2024 12:11:00,Debit Card,Entertainment,Streaming,Synthetic sample transaction 054,770.0,Expense,INR
+11/06/2024,Cash,Salary,Monthly pay,Synthetic sample transaction 055,32000.0,Income,INR
+14/06/2024 14:25:00,UPI,Education,,Synthetic sample transaction 056,1688.0,Expense,INR
+17/06/2024,Debit Card,Food,Groceries,,810.0,Expense,INR
+20/06/2024 16:39:00,Cash,Money transfer,Family transfer,Synthetic sample transaction 058,800.0,Expense,INR
+23/06/2024,UPI,Public Provident Fund,Monthly deposit,Synthetic sample transaction 059,1500.0,Expense,INR
+26/06/2024 18:53:00,Debit Card,Health,Pharmacy,Synthetic sample transaction 060,1567.0,Expense,INR
+29/06/2024,Cash,Entertainment,Streaming,Synthetic sample transaction 061,1091.0,Expense,INR
+02/07/2024 10:07:00,UPI,Utilities,Electricity,Synthetic sample transaction 062,1346.0,Expense,INR
+05/07/2024,Debit Card,Transportation,Occasional travel,Synthetic sample transaction 063,12000.0,Expense,INR
+08/07/2024 12:21:00,Cash,Interest,Savings,Synthetic sample transaction 064,125.0,Income,INR
+11/07/2024,UPI,Transportation,Bus or metro,,196.0,Expense,INR
+14/07/2024 14:35:00,Debit Card,Money transfer,Own account,Synthetic sample transaction 066,2500.0,Transfer-Out,INR
+17/07/2024,Cash,Health,,Synthetic sample transaction 067,737.0,Expense,INR
+20/07/2024 16:49:00,UPI,Entertainment,Streaming,Synthetic sample transaction 068,223.0,Expense,INR
+23/07/2024,Debit Card,Utilities,Electricity,Synthetic sample transaction 069,1181.0,Expense,INR
+26/07/2024 18:03:00,Cash,Investment,Monthly contribution,Synthetic sample transaction 070,2000.0,Expense,INR
+29/07/2024,UPI,Food,Groceries,Synthetic sample transaction 071,1141.0,Expense,INR
+01/08/2024 10:17:00,Debit Card,Transportation,Bus or metro,Synthetic sample transaction 072,638.0,Expense,INR
+04/08/2024,Cash,Salary,Monthly pay,,32000.0,Income,INR
+07/08/2024 12:31:00,UPI,Health,Pharmacy,Synthetic sample transaction 074,629.0,Expense,INR
+10/08/2024,Debit Card,Entertainment,Streaming,Synthetic sample transaction 075,976.0,Expense,INR
+13/08/2024 14:45:00,Cash,Utilities,Electricity,Synthetic sample transaction 076,328.0,Expense,INR
+16/08/2024,UPI,Money transfer,Family transfer,Synthetic sample transaction 077,800.0,Expense,INR
+19/08/2024 16:59:00,Debit Card,Food,,Synthetic sample transaction 078,1360.0,Expense,INR
+22/08/2024,Cash,Money transfer,Own account,Synthetic sample transaction 079,2500.0,Transfer-Out,INR
+25/08/2024 18:13:00,UPI,Household,Supplies,Synthetic sample transaction 080,1507.0,Expense,INR
+28/08/2024,Debit Card,Health,Pharmacy,,1222.0,Expense,INR
+31/08/2024 10:27:00,Cash,Interest,Savings,Synthetic sample transaction 082,125.0,Income,INR
+03/09/2024,UPI,Utilities,Electricity,Synthetic sample transaction 083,672.0,Expense,INR
+06/09/2024 12:41:00,Debit Card,Education,Books,Synthetic sample transaction 084,90.0,Expense,INR
+09/09/2024,Cash,Food,Groceries,Synthetic sample transaction 085,1776.0,Expense,INR
+12/09/2024 14:55:00,UPI,Transportation,Bus or metro,Synthetic sample transaction 086,1495.0,Expense,INR
+15/09/2024,Debit Card,Household,Supplies,Synthetic sample transaction 087,795.0,Expense,INR
+18/09/2024 16:09:00,Cash,Public Provident Fund,Monthly deposit,Synthetic sample transaction 088,1500.0,Expense,INR
+21/09/2024,UPI,Entertainment,,,784.0,Expense,INR
+24/09/2024 18:23:00,Debit Card,Utilities,Electricity,Synthetic sample transaction 090,984.0,Expense,INR
+27/09/2024,Cash,Salary,Monthly pay,Synthetic sample transaction 091,32000.0,Income,INR
+30/09/2024 10:37:00,UPI,Money transfer,Own account,Synthetic sample transaction 092,1000.0,Transfer-Out,INR
+03/10/2024,Debit Card,Investment,Monthly contribution,Synthetic sample transaction 093,2000.0,Expense,INR
+06/10/2024 12:51:00,Cash,Transportation,Occasional travel,Synthetic sample transaction 094,12000.0,Expense,INR
+09/10/2024,UPI,Health,Pharmacy,Synthetic sample transaction 095,225.0,Expense,INR
+12/10/2024 14:05:00,Debit Card,Money transfer,Family transfer,Synthetic sample transaction 096,800.0,Expense,INR
+16/01/2024 14:35:00,Debit Card,Utilities,Electricity,Synthetic sample transaction 006,1365.0,Expense,INR
